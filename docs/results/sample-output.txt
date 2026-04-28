@@ -1,0 +1,45 @@
+SORT TEST
+
+size 10
+
+random:
+bubble = 5025
+merge = 7802
+search = 2882
+
+sorted:
+bubble = 575
+merge = 2924
+search = 549
+
+example:
+before:
+911 945 461 716 525 96 644 266 722 537
+after bubble:
+96 266 461 525 537 644 716 722 911 945
+
+
+size 100
+
+random:
+bubble = 134787
+merge = 44282
+search = 1433
+
+sorted:
+bubble = 2366
+merge = 36892
+search = 679
+
+
+size 1000
+
+random:
+bubble = 66197473
+merge = 741160
+search = 8598
+
+sorted:
+bubble = 89423
+merge = 177965
+search = 8945
